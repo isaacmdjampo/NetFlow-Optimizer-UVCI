@@ -1,0 +1,10 @@
+﻿*.o
+netflow
+*.out
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+*.log
+tmp/
